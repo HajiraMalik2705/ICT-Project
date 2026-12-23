@@ -1,0 +1,54 @@
+/* Base & Box-Model Styling */
+body {
+  background-color: #f8f9fa;
+  color: #212529;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Class Selector */
+.hero-banner {
+  background-color: #ffffff;
+  padding: 2rem 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.filter-box {
+  background-color: #e9ecef;
+  border: 1px solid #ced4da;
+  padding: 1.25rem;
+}
+
+.booking-card {
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+}
+
+/* Descendant Selectors */
+.highlight-list li {
+  margin-bottom: 0.4rem;
+  color: #343a40;
+}
+
+#workshopTable tbody tr:hover {
+  background-color: #eef5ff;
+  transition: background-color 0.15s ease-in-out;
+}
+
+/* ID Selector */
+#bookingResult {
+  font-weight: 500;
+}
+
+/* Hover and Visible Focus States for Accessibility */
+.btn-primary:hover {
+  background-color: #0b5ed7;
+  border-color: #0a58ca;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #ff9800;
+  outline-offset: 2px;
+}
