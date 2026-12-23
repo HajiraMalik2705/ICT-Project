@@ -1,0 +1,32 @@
+Team Contribution Log - CS181L Group Project P1
+================================================
+Air University, Kharian Campus
+Project: Campus Workshop Information & Booking Toolkit
+
+1. Aiman Ansar (Registration ID: 2630072)
+   Role: HTML Structure & PowerPoint Presentation
+   Completed Work:
+   - Built semantic HTML5 page structure (index.html) with headings, list, table & accessible form
+   - Added relative image, inline SVG logo, Bootstrap 5.3 grid, collapsible navbar & accordion
+   - Integrated intro video (assets/intro-clip.mp4) with captions (captions.vtt) and transcript
+   - Designed 6-slide ICT-themed PowerPoint presentation (Times New Roman)
+
+2. Eman Fatima (Registration ID: 2630491)
+   Role: JavaScript Interactivity & Excel Analysis
+   Completed Work:
+   - Created Excel workbook with Available & BookedValue formulas, totals (PKR 27,450), mean fee (PKR 608.33) & chart
+   - Built app.js with workshops array (W1-W6) and dynamic DOM table/dropdown rendering
+   - Implemented case-insensitive title search, category filter, Reset button & booking validation
+   - Verified all 6 required boundary test cases without mutating seat counts
+
+3. Hajira Malik (Registration ID: 2630558)
+   Role: CSS Styling & Microsoft Access Database
+   Completed Work:
+   - Wrote external stylesheet (css/styles.css) with class, ID & descendant selectors
+   - Applied box-model styling, hover effects & accessible :focus-visible orange outline
+   - Built CampusWorkshops.accdb with Workshops table (Text PK: ID, Title, Category, FeePKR, Capacity, Booked)
+   - Created saved SQL query (qryAvailableWebWorkshops), data-entry form (frmWorkshops) & query report (rptAvailableWebWorkshops)
+
+Verification Note
+-----------------
+All six workshop records (W1-W6) match consistently across Excel, Microsoft Access, and JavaScript.
